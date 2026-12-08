@@ -4,7 +4,7 @@ AI Spirit keeps people's personal data on their own PC, so we take security repo
 
 ## Reporting a vulnerability
 
-- Email **getaispirit@gmail.com** with the subject line `Security report`.
+- Email **support@get-ai-spirit.com** with the subject line `Security report`.
 - Please **do not** open a public issue or pull request for security problems.
 - Include what you found, how to reproduce it, and which version you tested (shown in the app).
 - Please use invented test data, never someone's real personal data.

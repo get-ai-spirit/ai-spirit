@@ -51,7 +51,7 @@ A rule pack is a small folder with a `pack.json` and a short `README.md`. See:
 
 AI Spirit is a young startup and we are currently building the team. Independent developers are very welcome, whether you want to write a few rule packs, test your MCP server against Spirit, or work with us more closely.
 
-If that sounds like you, email **getaispirit@gmail.com** with a short note and a link to something you built. See [`TEAM.md`](TEAM.md).
+If that sounds like you, email **support@get-ai-spirit.com** with a short note and a link to something you built. See [`TEAM.md`](TEAM.md).
 
 ## Honest limits
 
@@ -63,4 +63,4 @@ If that sounds like you, email **getaispirit@gmail.com** with a short note and a
 
 ## Security
 
-Please report vulnerabilities privately to **getaispirit@gmail.com**, not as public issues. See [`SECURITY.md`](SECURITY.md).
+Please report vulnerabilities privately to **support@get-ai-spirit.com**, not as public issues. See [`SECURITY.md`](SECURITY.md).

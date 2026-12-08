@@ -44,4 +44,4 @@ Be kind, be patient and assume good intent. No harassment, discrimination or per
 
 ## Security
 
-Please **do not** open public issues for security problems. Report vulnerabilities privately to **getaispirit@gmail.com**. See [`SECURITY.md`](SECURITY.md).
+Please **do not** open public issues for security problems. Report vulnerabilities privately to **support@get-ai-spirit.com**. See [`SECURITY.md`](SECURITY.md).

@@ -1,0 +1,87 @@
+{
+  "id": "basic-sharing",
+  "name": "Basic sharing levels",
+  "version": "1.1.0",
+  "author": "AI Spirit team",
+  "description": "Sensible default levels: money and health stay in the closest circle, home address only for friends, job and skills for work, hobbies for acquaintances. Works for English and German knowledge.",
+  "type": "sharing",
+  "rules": [
+    {
+      "match": { "category": "money" },
+      "level": "everything",
+      "reason": "Money matters are very personal and only for the closest circle."
+    },
+    {
+      "match": { "keywords": ["salary", "bank", "debt", "loan", "tax", "savings", "invoice", "Gehalt", "Lohn", "Konto", "Schulden", "Kredit", "Steuer", "Erspar", "Rechnung", "Miete"] },
+      "level": "everything",
+      "reason": "Words about money point to personal finances."
+    },
+    {
+      "match": { "category": "health" },
+      "level": "everything",
+      "reason": "Health details are very personal and only for the closest circle."
+    },
+    {
+      "match": { "keywords": ["doctor", "dentist", "diagnosis", "medication", "therapy", "hospital", "Arzt", "Ärztin", "Zahnarzt", "Diagnose", "Medikament", "Therapie", "Krankenhaus", "Allergie"] },
+      "level": "everything",
+      "reason": "Words about health point to medical details."
+    },
+    {
+      "match": { "category": "home_address" },
+      "level": "friend",
+      "reason": "Where someone lives is for friends, not for acquaintances or work contacts."
+    },
+    {
+      "match": { "keywords": ["wohne", "Wohnung", "Adresse", "Straße", "Strasse", "umgezogen"] },
+      "level": "friend",
+      "reason": "German words about where someone lives are for friends."
+    },
+    {
+      "match": { "category": "job" },
+      "level": "work",
+      "reason": "Job knowledge is useful for work contacts."
+    },
+    {
+      "match": { "keywords": ["arbeite", "Beruf", "Firma", "Kollege", "Kollegin", "Projektleiter"] },
+      "level": "work",
+      "reason": "German words about the job are useful for work contacts."
+    },
+    {
+      "match": { "category": "skills" },
+      "level": "work",
+      "reason": "Skills help work contacts know who can do what."
+    },
+    {
+      "match": { "keywords": ["spreche", "Fremdsprache", "Ausbildung", "Zertifikat", "kenne mich"] },
+      "level": "work",
+      "reason": "German words about skills help work contacts know who can do what."
+    },
+    {
+      "match": { "category": "hobbies" },
+      "level": "acquaintance",
+      "reason": "Hobbies are easy to share and help people connect."
+    },
+    {
+      "match": { "keywords": ["Hobby", "spiele", "Schach", "wandere", "Wandern", "Sport", "Musik", "Garten"] },
+      "level": "acquaintance",
+      "reason": "German words about hobbies are easy to share."
+    }
+  ],
+  "tests": [
+    { "input": "Note: paid back the car loan this month", "expected": "everything" },
+    { "input": "Salary goes up in March", "expected": "everything" },
+    { "input": "Dentist appointment on Friday at 10", "expected": "everything" },
+    { "input": "Started new medication for allergies", "expected": "everything" },
+    { "input": "We moved to 12 Example Street", "expected": "friend" },
+    { "input": "Works as a project manager at a logistics company", "expected": "work" },
+    { "input": "Speaks Spanish and knows spreadsheets well", "expected": "work" },
+    { "input": "Loves hiking and plays chess on Sundays", "expected": "acquaintance" },
+    { "input": "Tax return for the bakery hobby income", "expected": "everything" },
+    { "input": "Mein Gehalt steigt im März", "expected": "everything" },
+    { "input": "Zahnarzttermin am Freitag um 10", "expected": "everything" },
+    { "input": "Wir wohnen in der Beispielgasse 5", "expected": "friend" },
+    { "input": "Ich arbeite als Projektleiterin bei einer Spedition", "expected": "work" },
+    { "input": "Ich spreche Spanisch und Englisch", "expected": "work" },
+    { "input": "Ich spiele sonntags Schach", "expected": "acquaintance" }
+  ]
+}

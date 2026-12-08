@@ -45,3 +45,7 @@ Be kind, be patient and assume good intent. No harassment, discrimination or per
 ## Security
 
 Please **do not** open public issues for security problems. Report vulnerabilities privately to **support@get-ai-spirit.com**. See [`SECURITY.md`](SECURITY.md).
+
+## License of contributions
+
+By submitting a pull request, you agree that your contribution is licensed under the [MIT License](LICENSE) of this repository, and you confirm that you have the right to submit it ([Developer Certificate of Origin 1.1](https://developercertificate.org/)). Please do not submit content you copied from elsewhere unless its license allows this.

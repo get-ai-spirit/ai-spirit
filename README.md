@@ -64,3 +64,11 @@ If that sounds like you, email **support@get-ai-spirit.com** with a short note a
 ## Security
 
 Please report vulnerabilities privately to **support@get-ai-spirit.com**, not as public issues. See [`SECURITY.md`](SECURITY.md).
+
+## License and trademarks
+
+The rule packs and documentation in this repository are released under the [MIT License](LICENSE).
+
+The AI Spirit software itself is proprietary and is not part of this repository. "AI Spirit" and the AI Spirit logo are trademarks of 710 Seven Ten Co., Ltd. and are not licensed under the MIT License.
+
+Maintained by 710 Seven Ten Co., Ltd. (Thailand) · [get-ai-spirit.com](https://get-ai-spirit.com)

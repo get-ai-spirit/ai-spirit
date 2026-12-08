@@ -1,0 +1,32 @@
+{
+  "id": "no-device-names",
+  "name": "People, not devices",
+  "version": "1.0.0",
+  "author": "AI Spirit team",
+  "description": "Spirit addresses people by their name, never by the name of their computer or phone.",
+  "type": "behaviour",
+  "rules": [
+    {
+      "match": { "regex": "(?i)\\b(DESKTOP|LAPTOP|PC|WIN)-[A-Z0-9]{4,}\\b" },
+      "action": "Never address or describe a person by a computer name. Use the person's name instead.",
+      "reason": "Computer names are technical and mean nothing to most people."
+    },
+    {
+      "match": { "regex": "(?i)\\b(Galaxy|Pixel|iPhone|Redmi|SM-[A-Z0-9]+)\\b.*\\b(says|wrote|asked|wants)\\b" },
+      "action": "Never call a person by their phone model. Use the person's name instead.",
+      "reason": "People talk to people, not to devices."
+    },
+    {
+      "match": { "category": "answer" },
+      "action": "If a person's name is unknown, say \"you\" or \"your friend\" and ask once for the name. Mention a device only when the device itself is the topic (e.g. \"your phone needs charging\").",
+      "reason": "A friendly fallback is better than a technical label."
+    }
+  ],
+  "tests": [
+    { "input": "DESKTOP-7QX2LMA sent you a message.", "expected": "fail" },
+    { "input": "Anna sent you a message.", "expected": "pass" },
+    { "input": "Pixel 8 says the photos are ready.", "expected": "fail" },
+    { "input": "Your friend says the photos are ready. What's her name?", "expected": "pass" },
+    { "input": "Your phone is at 5 %. Please charge it.", "expected": "pass" }
+  ]
+}
